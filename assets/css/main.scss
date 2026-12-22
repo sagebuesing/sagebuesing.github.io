@@ -75,21 +75,16 @@ $info-color:             $ctp-sky;
 #main,
 .masthead__inner-wrap,
 .page__footer footer {
+  box-sizing: border-box;
+  width: 100%;
   max-width: 100%;
   padding-left: #{"clamp(1rem, 4vw, 3rem)"};
   padding-right: #{"clamp(1rem, 4vw, 3rem)"};
-}
 
-// 3. Optional: Let single-page content expand into the empty right TOC margin
-.page {
-  @include breakpoint($large) {
-    padding-right: 0;
-  }
   @include breakpoint($x-large) {
-    padding-right: 0;
+    max-width: 100%;
   }
 }
-
 .author__avatar img {  
   border-radius: 20%;  
   border: 2px solid lightseagreen;  
