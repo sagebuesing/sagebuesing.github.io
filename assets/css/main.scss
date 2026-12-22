@@ -76,8 +76,8 @@ $info-color:             $ctp-sky;
 .masthead__inner-wrap,
 .page__footer footer {
   max-width: 100%;
-  padding-left: clamp(1rem, 4vw, 3rem);  // Scales from 16px on small screens to 48px on wide screens
-  padding-right: clamp(1rem, 4vw, 3rem);
+  padding-left: #{"clamp(1rem, 4vw, 3rem)"};
+  padding-right: #{"clamp(1rem, 4vw, 3rem)"};
 }
 
 // 3. Optional: Let single-page content expand into the empty right TOC margin
